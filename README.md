@@ -1,7 +1,7 @@
 # LLM Output Tester
 
-A small Python project for automatically testing text answers from an LLM.
-It checks keywords, answer length, valid JSON and forbidden phrases, and uses a
+A small Python project to automatically analyze text answers from an LLM.
+It checks keywords, answer length, valid JSON and forbidden phrases.It makes use of a 
 fake model so tests are fast and repeatable. Tests run with pytest, and a GitHub
 Actions workflow runs them on every push.
 
